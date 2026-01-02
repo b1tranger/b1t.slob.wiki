@@ -1,1 +1,1 @@
-Welcome to the b1t.slob wiki!
+Welcome to the slob wiki!
